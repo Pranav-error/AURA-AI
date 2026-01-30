@@ -1,7 +1,9 @@
 # 🏥 Aura Medical Dashboard
 
 ## Privacy-Preserving AI Medical Diagnosis on Cardano
-
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Powered-4285F4?logo=google-cloud&logoColor=white)](https://cloud.google.com/)
+[![Vertex AI](https://img.shields.io/badge/Vertex_AI-Custom_Models-4285F4?logo=google&logoColor=white)](https://cloud.google.com/vertex-ai)
+[![Gemini](https://img.shields.io/badge/Gemini_1.5-Reasoning_Engine-8E75B2?logo=google&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Cardano](https://img.shields.io/badge/Cardano-Preprod-blue)](https://preprod.cardanoscan.io/)
 [![Midnight](https://img.shields.io/badge/Midnight-ZK%20Proofs-purple)](https://midnight.network/)
@@ -21,6 +23,12 @@ Track - 3
 | **💰 Trust Issues** | Patients must trust platforms with upfront payments before receiving service |
 | **🤖 Centralized AI** | Single points of failure, no verification that AI models weren't tampered with |
 | **📊 No Accountability** | Cannot prove AI analysis was performed correctly without revealing sensitive data |
+
+### 🧠 Intelligence Layer (Google Cloud)
+Aura uses a **Neuro-Symbolic** approach that chains pixel-perfect vision with cognitive reasoning:
+* **Vertex AI (Vision):** Hosts our custom **ResUNet** & **MedSAM** models. These are fine-tuned on histology datasets to perform high-precision tumor segmentation that generic models miss.
+* **Gemini 1.5 Pro (Reasoning):** Acts as a "Virtual Pathologist." We feed the segmentation data into Gemini to analyze nuclear morphology (shape/size) and generate a **human-readable clinical report** explaining *why* the diagnosis is malignant or benign.
+* **Cloud Functions:** Serverless orchestration that triggers the AI pipeline instantly when a patient pays via Cardano.
 
 ---
 
