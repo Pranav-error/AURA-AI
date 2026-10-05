@@ -50,3 +50,7 @@ Thumbs.db
 # Lock files (optional - uncomment what you don't need)
 # package-lock.json
 # yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
